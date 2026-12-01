@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3C估算筆記 (ValuLog) — 官方支援與說明 | TWiC Studio</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --primary: #2563eb;
+      --indigo: #312e81;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #1f2937;
+        --accent-soft: rgba(96, 165, 250, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--primary), var(--indigo));
+      color: #ffffff;
+      padding: 56px 20px 44px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0 auto;
+      max-width: 620px;
+      font-size: 16px;
+      opacity: 0.92;
+    }
+    .nav-links {
+      margin-top: 22px;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.16);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.26);
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      color: var(--text);
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 16px;
+      color: var(--primary);
+    }
+    p, li {
+      color: var(--text);
+      font-size: 15px;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    .faq-item {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .contact-box {
+      background: var(--accent-soft);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+    a.link {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a.link:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="badge">TWiC Studio · iOS App Support</div>
+    <h1>3C估算筆記 · ValuLog</h1>
+    <p>追蹤手邊 3C 產品的二手折舊曲線、市價比價、三段彈性定價策略與一鍵賣場文案。</p>
+    <p style="margin-top: 6px; font-size: 14px; opacity: 0.84;">Track resale depreciation curves, market comparisons, 3-tier pricing strategies, and ready-to-post listing copy for your personal electronics.</p>
+    <nav class="nav-links">
+      <a href="#faq">常見問題 FAQ</a>
+      <a href="#contact">聯絡支援 Support</a>
+      <a href="privacy.html">隱私權政策 Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>主要功能 / Key Features</h2>
+      <ul>
+        <li><strong>折舊時間序列與 12 個月預測</strong>：輸入購入日期、金額與成色，自動計算持有天數、每日折舊成本與平滑殘值曲線。</li>
+        <li><strong>免費二手市價比價與錨點校準</strong>：一鍵帶入型號查詢主流平台二手行情，手動填入實價即可即時校準折線圖。</li>
+        <li><strong>三段彈性定價策略</strong>：提供「極速脫手／行情適中／高標測試」三段建議售價，並顯示多放 30 天的預估折舊提醒，點選即連動賣場文案。</li>
+        <li><strong>純本機儲存與隱私優先</strong>：所有資產資料與選填實機照片皆僅保存在您的 iPhone 本機，免註冊帳號即可離線使用。</li>
+      </ul>
+      <p class="muted"><strong>English Summary:</strong> ValuLog helps you log purchase dates, prices, and device conditions to track depreciation over time, compare secondhand market listings, pick between Fast / Balanced / High pricing tiers, and generate listing copy—stored 100% locally on your device.</p>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>常見問題 / Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3>Q1：需要註冊帳號或付費才能使用嗎？</h3>
+        <p>不需要。3C估算筆記（ValuLog）完全免註冊即可使用，核心的折舊曲線、市價紀錄錨點、免費平台比價、三段彈性定價與賣場文案皆可免費離線操作。</p>
+        <p class="muted">No account is required. Core depreciation tracking, manual market snapshots, 3-tier pricing, and listing copy work locally without sign-in.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q2：AI 估價功能如何使用？一定要填 API Key 嗎？</h3>
+        <p>AI 估價為選用進階功能。您可直接使用免費的平台比價按鈕查價並手動填入市價；若希望啟用 AI 輔助估算，可於右上角「設定」填入您個人的 Google Gemini API Key（透過 iOS Keychain 加密儲存於本機）。</p>
+        <p class="muted">AI valuation is optional. You can enter market prices manually or optionally supply your own Google Gemini API key in Settings (stored securely in iOS Keychain on-device).</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q3：系統估算的二手價準確嗎？</h3>
+        <p>系統折舊曲線、三段建議售價與 AI 估價皆僅供參考，實際成交價仍會受機況、電池健康度、保固、配件完整性及買賣雙方合意影響。</p>
+        <p class="muted">All depreciation curves, pricing tiers, and AI estimates are for reference only. Actual resale prices depend on device condition and buyer-seller agreement.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Q4：如何刪除我的資料？</h3>
+        <p>您可於 App 清單中左滑刪除單筆 3C 紀錄，或直接解除安裝 App 即可清除所有本機資料。我們沒有任何雲端伺服器留存您的資料。</p>
+        <p class="muted">Swipe left on any item to delete it, or uninstall the app to remove all locally stored data. No copies are stored on external servers.</p>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>技術支援與意見回饋 / Contact &amp; Support</h2>
+      <p>若您在使用 <strong>3C估算筆記（ValuLog）</strong> 時遇到任何問題、功能建議或合作聯繫，歡迎透過電子郵件與我們聯絡，我們會盡快回覆：</p>
+      <p class="muted">For bug reports, feature suggestions, or support inquiries regarding ValuLog, please email us:</p>
+      <div class="contact-box">
+        <div><strong>開發者 / Developer：</strong>TWiC Studio（Tienwen Chen）</div>
+        <div><strong>支援信箱 / Email：</strong><a class="link" href="mailto:lamer1974@gmail.com">lamer1974@gmail.com</a></div>
+        <div><strong>隱私權政策 / Privacy Policy：</strong><a class="link" href="privacy.html">檢視完整隱私權政策 (View Privacy Policy)</a></div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 TWiC Studio. All rights reserved. · ValuLog (3C估算筆記)
+    </footer>
+  </main>
+</body>
+</html>
+
