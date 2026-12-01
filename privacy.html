@@ -107,16 +107,22 @@
 
     <section class="card">
       <h2>繁體中文版（隱私權政策）</h2>
-      <p>感謝您使用由 <strong>TWiC Studio</strong> 開發之「<strong>3C估算筆記（ValuLog）</strong>」（以下稱「本應用程式」）。我們高度重視您的個人隱私，以下清楚說明本應用程式如何處理您的資料：</p>
+      <p>感謝您使用由 <strong>TWiC Studio</strong> 開發之「<strong>3C估算筆記（ValuLog）</strong>」（以下稱「本應用程式」）。我們高度重視您的個人隱私，以下清楚說明本機儲存與選用第三方 AI 功能之資料處理方式：</p>
 
-      <h3>1. 不收集個人資料、純本機儲存</h3>
-      <p>本應用程式不要求建立帳號，亦未架設任何雲端後端伺服器。您於本應用程式內輸入的 3C 產品名稱、購入價格、購入日期、成色備註、市價紀錄與選填照片，皆透過 Apple SwiftData <strong>僅儲存於您的裝置本機</strong>。我們不會收集、上傳、追蹤、分析或出售您的任何資料，也不含任何第三方廣告追蹤 SDK。</p>
+      <h3>1. 本機儲存（不收集個人資料）</h3>
+      <p>本應用程式不要求建立帳號，亦未架設任何雲端後端伺服器。您於本應用程式內輸入的 3C 產品名稱、購入價格、購入日期、成色備註、市價紀錄與選填照片，皆透過 Apple SwiftData <strong>僅儲存於您的裝置本機</strong>。TWiC Studio 不會收集、上傳、追蹤、分析或出售您的任何資料，本應用程式亦不含任何第三方廣告或追蹤 SDK。</p>
 
       <h3>2. 相簿存取權限（選填）</h3>
-      <p>本應用程式僅在您主動點選「選擇實機照片」時，透過 iOS 系統原生的照片選擇器（PhotosPicker）讀取您所挑選的單張圖片。該圖片僅儲存於您裝置本機，除非您主動使用 iOS 分享功能傳送，否則絕不會傳送至任何外部伺服器。</p>
+      <p>本應用程式僅在您主動點選「選擇實機照片」時，透過 iOS 系統原生的照片選擇器（PhotosPicker）讀取您所挑選的單張圖片。該圖片僅儲存於您裝置本機，絕不會傳送至第三方 AI 或任何外部伺服器（除非您主動使用 iOS 分享功能傳送）。</p>
 
-      <h3>3. 選用第三方 AI 估價服務（自行填入 API Key）</h3>
-      <p>若您於設定頁面主動填入個人 Google Gemini API Key 並點擊 AI 估價按鈕，您的金鑰將透過 iOS 原生 Keychain 加密保存於本機裝置；查詢時僅會將該件產品的非個人化規格資訊（品牌、型號、規格、購入日期與原價、外觀成色與補充說明）直接由您的裝置傳送至 Google Gemini API（<code>generativelanguage.googleapis.com</code>）進行行情估算。TWiC Studio 不會經手、紀錄或取得您的 API Key 與查詢內容；該請求受 Google 隱私權與 API 條款規範。</p>
+      <h3>3. 選用第三方 AI 估價服務（BYOK 自備金鑰、明確同意與資料分層說明）</h3>
+      <ul>
+        <li><strong>明確同意與隨時撤回</strong>：本功能完全選用。僅在您自行填入個人 Google Gemini API Key 並於 App 內明確勾選／點擊同意後，本應用程式才會發送請求；您隨時可於「AI 設定」關閉同意開關以立即撤回授權，或一鍵刪除金鑰。</li>
+        <li><strong>最小必要傳輸欄位</strong>：送出至 Google Gemini API（<code>generativelanguage.googleapis.com</code>）之內容<strong>嚴格僅限非個人化產品結構規格</strong>（品牌、型號、規格、品類、購入日期與原價、外觀成色及盒裝狀態）；<strong>絕不會傳送您的自由文字備註、個人聯絡資訊或實機照片</strong>。</li>
+        <li><strong>金鑰本機加密</strong>：您的 API Key 透過 iOS 原生 Keychain 加密儲存於本機裝置，TWiC Studio 無法存取、紀錄或經手您的金鑰與查詢內容。</li>
+        <li><strong>Google Gemini 免費層 vs. 付費層資料條款</strong>：本功能屬自備金鑰（BYOK），實際資料使用方式、費用計價、年齡與所在地區適用規範悉依您個人 Google AI Studio 方案條款為準（例如 Google 免費層 API 依其條款可能被用於改善產品，付費層則適用付費版資料保護條款；本應用程式不代收任何 AI 費用）。</li>
+        <li><strong>Google Search Grounding 說明</strong>：本應用程式 v1.0 <strong>未啟用</strong> Google Search Grounding 功能。</li>
+      </ul>
 
       <h3>4. 外部平台連結</h3>
       <p>本應用程式提供前往第三方二手交易或搜尋網站（如旋轉拍賣、蝦皮、PTT、Google、Facebook Marketplace）之快捷連結。當您點擊並離開本應用程式後，您於該等外部網站之行為受各該平台之隱私權政策規範。</p>
@@ -130,16 +136,22 @@
 
     <section class="card">
       <h2>English Version (Privacy Policy)</h2>
-      <p>Thank you for using <strong>ValuLog (3C估算筆記)</strong>, developed by <strong>TWiC Studio</strong> ("the App"). We respect your privacy and designed the App to operate locally on your device.</p>
+      <p>Thank you for using <strong>ValuLog (3C估算筆記)</strong>, developed by <strong>TWiC Studio</strong> ("the App"). We respect your privacy and clearly distinguish between local-only storage and optional third-party AI processing:</p>
 
-      <h3>1. No Personal Data Collection &amp; Local-Only Storage</h3>
-      <p>The App does not require user registration and does not operate any backend servers. All electronics records, purchase prices, dates, market price snapshots, notes, and optional device photos are stored <strong>exclusively on your device</strong> using Apple SwiftData. We do not collect, transmit, sell, or share your personal data, and the App contains no third-party advertising or analytics trackers.</p>
+      <h3>1. Local-Only Storage (No Personal Data Collection)</h3>
+      <p>The App does not require user registration and operates no backend servers. All electronics records, purchase prices, dates, market snapshots, notes, and optional device photos are stored <strong>exclusively on your device</strong> via Apple SwiftData. TWiC Studio does not collect, transmit, track, sell, or share your personal data, and the App contains no third-party advertising or analytics trackers.</p>
 
       <h3>2. Optional Photo Library Access</h3>
-      <p>If you choose to attach a photo of your device, the App uses Apple's privacy-preserving system <code>PhotosPicker</code> to access only the specific photo you select. Selected photos remain locally on your device unless you explicitly share them using the iOS Share Sheet.</p>
+      <p>If you choose to attach a device photo, the App uses Apple's system <code>PhotosPicker</code> to access only the specific photo you select. Photos remain strictly on your device and are never transmitted to any third-party AI or external server unless you explicitly share them via the iOS Share Sheet.</p>
 
-      <h3>3. Optional Third-Party AI Valuation (Bring Your Own Key)</h3>
-      <p>If you optionally enter your own Google Gemini API Key in Settings, your key is stored securely on-device using Apple's native iOS Keychain. When you request an AI valuation, the App sends only non-personal product details (brand, model, specifications, purchase date/price, condition, and item notes) directly from your device to Google's Gemini API (<code>generativelanguage.googleapis.com</code>). TWiC Studio never sees, logs, or stores your API key or queries. Such requests are governed by Google's Privacy Policy and API terms.</p>
+      <h3>3. Optional Third-Party AI Valuation (BYOK, Explicit Consent &amp; Tier Distinction)</h3>
+      <ul>
+        <li><strong>Explicit Opt-In &amp; Revocation</strong>: AI valuation is strictly optional. Data is transmitted only after you provide your own Google Gemini API Key and grant explicit consent inside the App. You may revoke consent or delete your API key at any time in AI Settings.</li>
+        <li><strong>Minimal Non-Personal Payload</strong>: Requests sent directly from your device to Google's Gemini API (<code>generativelanguage.googleapis.com</code>) include <strong>only structured, non-personal product specifications</strong> (brand, model, spec, category, purchase date/price, condition, and box status). <strong>Free-text user notes, personal identifiers, and device photos are never sent.</strong></li>
+        <li><strong>On-Device Keychain Security</strong>: Your API key is stored locally in Apple's native iOS Keychain. TWiC Studio never sees, logs, or stores your API key or queries.</li>
+        <li><strong>Gemini Free Tier vs. Paid Tier &amp; Terms</strong>: Because this feature uses Bring Your Own Key (BYOK), data handling, billing, age eligibility, and regional availability are governed by your Google AI Studio plan and Google's API Terms (for example, Google's Free Tier vs. Paid Tier terms differ regarding whether prompts may be used to improve Google products). The App charges no AI fees.</li>
+        <li><strong>Google Search Grounding</strong>: Version 1.0 of the App does <strong>not</strong> enable Google Search Grounding.</li>
+      </ul>
 
       <h3>4. External Third-Party Links</h3>
       <p>The App provides convenience links to external marketplace and search websites (such as Carousell, Shopee, Google, and Facebook Marketplace). Once you leave the App via these links, your activity is governed by those third-party services' privacy policies.</p>
